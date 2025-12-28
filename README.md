@@ -1,5 +1,7 @@
 # goDnsBench
 
+![goWebBench Logo](assets/gowebbench-logo.png)
+
 A cross-platform DNS benchmarking tool with both TUI and GUI interfaces. Benchmark your DNS servers across multiple protocols including standard DNS, DNS over HTTPS (DoH), DNS over TLS (DoT), and DNS over QUIC (DoQ).
 
 ## Features
